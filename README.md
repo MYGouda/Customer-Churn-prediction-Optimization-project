@@ -135,20 +135,6 @@ Cross-validation is also performed to evaluate the model's ability to generalize
 
 ---
 
-## Future Improvements
-
-Potential enhancements include:
-
-* Remove non-informative features such as `customerID`
-* Compare multiple machine learning models (Logistic Regression, XGBoost, LightGBM)
-* Use One-Hot Encoding for categorical variables
-* Optimize using ROC-AUC or F1-score instead of accuracy
-* Handle class imbalance using SMOTE or class weights
-* Add Confusion Matrix and ROC Curve visualization
-* Perform feature importance analysis
-* Deploy the model as a web application using Streamlit or Flask
-
----
 
 ## How to Run
 
